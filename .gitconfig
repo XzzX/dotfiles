@@ -1,0 +1,18 @@
+[user]
+	name = Sebastian Eibl
+	email = sebastian.eibl@mpcdf.mpg.de
+[color]
+	ui = true
+[alias]
+	search = log -i --all-match
+	lg = log --all --decorate --oneline --graph
+    st = status
+    co = checkout
+[push]
+	default = simple
+[core]
+	editor = vim
+[rerere]
+	enabled = true
+[init]
+	defaultBranch = main
